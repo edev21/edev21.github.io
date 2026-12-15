@@ -79,7 +79,23 @@ h1 {
   letter-spacing: -0.02em;
   margin: 0 0 20px;
 }
-h2 { font-size: 1.8rem; margin: 0 0 16px; }
+/* Section headings: a small label with a short rule, so they sit above the project titles */
+h2 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+  margin: 0 0 28px;
+}
+h2::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 2px;
+  margin: 10px auto 0;
+  background: var(--accent);
+}
 .lead {
   font-size: 1.15rem;
   color: var(--muted);
@@ -139,8 +155,10 @@ h2 { font-size: 1.8rem; margin: 0 0 16px; }
   margin: 0 auto 20px;
 }
 .project-head h3 {
-  font-size: 1.6rem;
-  margin: 0 0 4px;
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin: 0 0 6px;
 }
 .project-head .tags {
   margin: 0 0 12px;
